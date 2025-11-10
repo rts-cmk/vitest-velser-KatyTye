@@ -6,7 +6,4 @@ export function ValueTester(input) {
 	else if (String(input) === input) { return "STRING" }
 	else if (Array.isArray(input)) { return "ARRAY" }
 	else if (Object(input) === input && !Array.isArray(input)) { return "OBJECT" }
-	else {
-		throw new Error("PASSED SOMETHING")
-	}
 }
