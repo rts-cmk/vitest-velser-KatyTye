@@ -8,9 +8,16 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "test": "vitest"
+    "test": "vitest --coverage.enabled=true",
+    "test:1": "vitest src/tests/ValueTester.test.jsx",
+    "test:2": "vitest src/tests/Debounce.test.jsx",
+    "test:3": "vitest src/tests/AsyncFetch.test.jsx",
+    "test:4": "vitest src/tests/ThrowValue.test.jsx",
+    "test:5": "vitest src/tests/GetTestUser.test.jsx",
+    "test:6": "vitest run --coverage"
   },
   "dependencies": {
+    "axios": "^1.13.2",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "vitest": "^4.0.8"
@@ -20,6 +27,7 @@
     "@types/react": "^19.2.2",
     "@types/react-dom": "^19.2.2",
     "@vitejs/plugin-react": "^5.1.0",
+    "@vitest/coverage-v8": "^4.0.8",
     "eslint": "^9.39.1",
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.24",
